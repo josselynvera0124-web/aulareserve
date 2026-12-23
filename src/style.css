@@ -1,0 +1,162 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #263247;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #172b4d;
+  padding: 18px 0;
+}
+
+.navbar-brand {
+  font-size: 25px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #244c80, #3978b9);
+  color: white;
+  padding: 65px 15px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.hero p {
+  margin-top: 12px;
+  font-size: 17px;
+}
+
+.section-title {
+  color: #172b4d;
+  font-weight: bold;
+}
+
+.espacio-card {
+  border: none;
+  border-radius: 14px;
+  transition: transform 0.2s;
+}
+
+.espacio-card:hover {
+  transform: translateY(-5px);
+}
+
+.icono-espacio {
+  font-size: 42px;
+}
+
+.precio {
+  color: #176b50;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+}
+
+footer {
+  background: #172b4d;
+  color: white;
+}
+
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero {
+    padding: 45px 15px;
+  }
+}
+
+
+/* FORMULARIO DE RESERVAS */
+
+#formReserva {
+  color: #263247;
+}
+
+#formReserva .form-label {
+  color: #172b4d;
+}
+
+#formReserva .form-control:focus,
+#formReserva .form-select:focus {
+  border-color: #3978b9;
+  box-shadow: 0 0 0 0.2rem rgba(57, 120, 185, 0.15);
+}
+
+.resumen-precio {
+  background: #f3f6fb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.resumen-precio p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.resumen-precio h4 {
+  color: #176b50;
+  font-weight: bold;
+}
+
+#formReserva button {
+  padding: 13px;
+  font-weight: bold;
+}
+
+/* TABLA DE RESERVAS */
+
+#listaReservas .table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#listaReservas .btn-danger {
+  font-size: 13px;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .section-title {
+    font-size: 23px;
+  }
+
+  .espacio-card {
+    margin-bottom: 5px;
+  }
+
+  .resumen-precio {
+    padding: 15px;
+  }
+
+  #listaReservas table {
+    font-size: 13px;
+  }
+}
